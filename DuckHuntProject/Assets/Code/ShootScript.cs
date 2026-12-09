@@ -13,6 +13,8 @@ public class ShootScript : MonoBehaviour
 
 
 
+
+
     public void Update()
     {
         Vector2 mouseScreenPos = Mouse.current.position.ReadValue();
