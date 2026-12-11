@@ -6,12 +6,23 @@ public class ShootScript : MonoBehaviour
 
     [SerializeField] Transform crosshair;
 
+    //[SerializeField] 
 
 
 
 
+    public void OnAttack(InputAction.CallbackContext context)
+    {
+        if(context.started)
+        {
+            //Aktivera collidern
+        }
 
-
+        if(context.canceled)
+        {
+            //Stöäng av colliderm
+        }
+    }
 
 
 
