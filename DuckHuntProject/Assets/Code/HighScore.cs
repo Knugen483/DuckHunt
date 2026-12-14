@@ -24,6 +24,7 @@ public class HighscoreManager : MonoBehaviour
             highscoreText.text = "Highscore: " + highscore;
         }
     }
+
 }
 
 
