@@ -31,6 +31,11 @@ public class DuckMove : MonoBehaviour
 
         if (collision.gameObject.CompareTag("crosshair"))
         {
+            ScoreManager scoreManager =
+            FindAnyObjectByType<ScoreManager>();
+
+            scoreManager.AddScore(10);
+
             Destroy(gameObject);
         }
     }
