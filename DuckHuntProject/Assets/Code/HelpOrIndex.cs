@@ -1,16 +1,15 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class HelpOrIndex : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public void Helps()
     {
-        
-    }
+        SceneManager.LoadScene("Help");
 
-    // Update is called once per frame
-    void Update()
+    }
+    public void Indexs()
     {
-        
+        SceneManager.LoadScene("Index");
     }
 }
