@@ -5,17 +5,18 @@ public class ShootScript : MonoBehaviour
 {
 
     [SerializeField] Transform crosshair;
-
-    //[SerializeField] 
-
-
-
+    [SerializeField] GameObject crosshairCollider;
 
     public void OnAttack(InputAction.CallbackContext context)
     {
         if(context.started)
         {
-            //Aktivera collidern
+            if (crosshairCollider.gameObject.CompareTag("duck")) ;
+            {
+                Debug.Log("duckattackable");
+             }
+
+            //if crosshair collider is overlapping the duck collider destroy duck.
         }
 
         if(context.canceled)
