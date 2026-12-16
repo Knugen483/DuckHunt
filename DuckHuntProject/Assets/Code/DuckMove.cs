@@ -24,21 +24,7 @@ public class DuckMove : MonoBehaviour
 
 
     }
-
-
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-
-        if (collision.gameObject.CompareTag("crosshair"))
-        {
-            ScoreManager scoreManager =
-            FindAnyObjectByType<ScoreManager>();
-
-            scoreManager.AddScore(10);
-
-            Destroy(gameObject);
-        }
-    }
+   
 
 
 

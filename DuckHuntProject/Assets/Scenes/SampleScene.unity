@@ -957,12 +957,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 436882337}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.72, y: -4.29, z: 0}
-  m_LocalScale: {x: 1.4478, y: 1.4478, z: 1.4478}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1.7733334, y: -2.2533333, z: 0}
+  m_LocalScale: {x: 0.96520007, y: 0.96520007, z: 1.4478}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1336662528}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &488314409
 GameObject:
@@ -1961,10 +1961,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: -7954768310431507431, guid: cbf36a07430a41643a0b1bd2eb9f2055, type: 3}
-      propertyPath: m_IsTrigger
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 1058182489746033585, guid: cbf36a07430a41643a0b1bd2eb9f2055, type: 3}
       propertyPath: m_LocalPosition.x
       value: -7.69
@@ -2004,10 +2000,6 @@ PrefabInstance:
     - target: {fileID: 1058182489746033585, guid: cbf36a07430a41643a0b1bd2eb9f2055, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8566398351750933700, guid: cbf36a07430a41643a0b1bd2eb9f2055, type: 3}
-      propertyPath: m_SleepingMode
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8672431984915592425, guid: cbf36a07430a41643a0b1bd2eb9f2055, type: 3}
       propertyPath: m_Name
@@ -2623,13 +2615,13 @@ MonoBehaviour:
     m_ActionName: 'Player/Look[/Mouse/delta]'
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
-        m_Mode: 1
+      - m_Target: {fileID: 1336662533}
+        m_TargetAssemblyTypeName: ShootScript, Assembly-CSharp
+        m_MethodName: OnAttack
+        m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -2706,6 +2698,17 @@ MonoBehaviour:
   m_DefaultActionMap: 
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!114 &1336662533 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: -2759267664136266265, guid: d79e15b03f686bf40b301353a4bf9aea, type: 3}
+  m_PrefabInstance: {fileID: 8793709406309662155}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 285396986}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0b2e7f236c910b478ef8f22b4dfc8fd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShootScript
 --- !u!1 &1390293309
 GameObject:
   m_ObjectHideFlags: 0
@@ -3177,6 +3180,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1593692840 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8672431984915592425, guid: cbf36a07430a41643a0b1bd2eb9f2055, type: 3}
+  m_PrefabInstance: {fileID: 1055736555}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1626013100
 GameObject:
   m_ObjectHideFlags: 0
@@ -4004,6 +4012,10 @@ PrefabInstance:
       propertyPath: crosshair
       value: 
       objectReference: {fileID: 1336662528}
+    - target: {fileID: -2759267664136266265, guid: d79e15b03f686bf40b301353a4bf9aea, type: 3}
+      propertyPath: targetDuck
+      value: 
+      objectReference: {fileID: 1593692840}
     - target: {fileID: -2103642920026589576, guid: d79e15b03f686bf40b301353a4bf9aea, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -4058,7 +4070,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 3675648936968786933, guid: d79e15b03f686bf40b301353a4bf9aea, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 436882339}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2801509478241775337, guid: d79e15b03f686bf40b301353a4bf9aea, type: 3}
       insertIndex: -1
@@ -4098,7 +4113,6 @@ SceneRoots:
   - {fileID: 616208453}
   - {fileID: 618573709}
   - {fileID: 1420756768}
-  - {fileID: 436882339}
   - {fileID: 1055736555}
   - {fileID: 1293742097}
   - {fileID: 1390293311}

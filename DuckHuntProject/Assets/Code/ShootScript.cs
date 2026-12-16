@@ -5,24 +5,50 @@ public class ShootScript : MonoBehaviour
 {
 
     [SerializeField] Transform crosshair;
-    [SerializeField] GameObject crosshairCollider;
+    [SerializeField] GameObject targetDuck;
+
+    bool OverlappingDuck = false;
+
+
+    private void Start()
+    {
+        Cursor.visible = false;
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("duck"))
+        {
+            OverlappingDuck = true;
+            targetDuck = collision.gameObject;
+        }
+    }
+
+    public void OnTriggerExit2D(Collider2D collision)
+    {
+        if (OverlappingDuck)
+        {
+            OverlappingDuck=false;
+            targetDuck = null;
+        }
+    }
 
     public void OnAttack(InputAction.CallbackContext context)
     {
-        if(context.started)
+        if(context.started && OverlappingDuck)
         {
-            if (crosshairCollider.gameObject.CompareTag("duck")) ;
-            {
-                Debug.Log("duckattackable");
-             }
-
-            //if crosshair collider is overlapping the duck collider destroy duck.
+            DestroyDuck();
         }
 
-        if(context.canceled)
-        {
-            //Stöäng av colliderm
-        }
+    }
+    public void DestroyDuck()
+    {
+        ScoreManager scoreManager =
+        FindAnyObjectByType<ScoreManager>();
+
+        scoreManager.AddScore(10);
+
+        Destroy(targetDuck);
     }
 
 
