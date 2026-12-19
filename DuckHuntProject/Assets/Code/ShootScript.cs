@@ -22,6 +22,16 @@ public class ShootScript : MonoBehaviour
             OverlappingDuck = true;
             targetDuck = collision.gameObject;
         }
+
+    
+        if (collision.gameObject.CompareTag("Gold_duck"))
+        {
+            OverlappingDuck = true;
+            targetDuck = collision.gameObject;
+        }
+    
+    
+    
     }
 
     public void OnTriggerExit2D(Collider2D collision)
@@ -38,15 +48,31 @@ public class ShootScript : MonoBehaviour
         if(context.started && OverlappingDuck)
         {
             DestroyDuck();
+            DestroyGold_duck();
         }
+       
 
     }
     public void DestroyDuck()
     {
+        
         ScoreManager scoreManager =
         FindAnyObjectByType<ScoreManager>();
 
+        
         scoreManager.AddScore(10);
+        
+        Destroy(targetDuck);
+    }
+
+    public void DestroyGold_duck()
+    {
+
+        ScoreManager scoreManager =
+        FindAnyObjectByType<ScoreManager>();
+
+
+        scoreManager.AddScore(20);
 
         Destroy(targetDuck);
     }

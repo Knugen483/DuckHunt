@@ -313,6 +313,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DuckSapwn
   duck2PreFab: {fileID: 8672431984915592425, guid: cbf36a07430a41643a0b1bd2eb9f2055, type: 3}
+  Gold_duckPreFab: {fileID: 8672431984915592425, guid: 66ce8b09268f63f40a35fbd2fb39175c, type: 3}
+  Gold_duckSpawnPositions: {fileID: 76437602}
   duck2SpawnPositions: {fileID: 76437602}
   spawnDelay: 5
 --- !u!1 &131508418
@@ -1844,6 +1846,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f41c6fe377683647808d63fe509c9de, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScoreManager
+  totalscore: 0
   score: 0
   scoreText: {fileID: 1303812896}
 --- !u!4 &831800313

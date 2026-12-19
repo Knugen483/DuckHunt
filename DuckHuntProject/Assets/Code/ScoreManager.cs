@@ -3,19 +3,17 @@ using UnityEngine;
 
 public class ScoreManager : MonoBehaviour
 {
+    [SerializeField] int totalscore;
     public int score = 0;
     public TMP_Text scoreText;
 
-    void Start()
-    {
-        scoreText.text = "Score: " + score;
-    }
+    
 
-    public void AddScore(int points)
+    public void AddScore(int Score)
     {
-        score += points;
+        totalscore += Score;
 
-        scoreText.text = "Score: " + score;
+        scoreText.text = "Score: " + totalscore.ToString();
 
     }
 }
